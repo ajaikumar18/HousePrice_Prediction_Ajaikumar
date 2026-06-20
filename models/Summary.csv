@@ -1,0 +1,5 @@
+Metric,Value
+Best Model,Gradient Boosting
+MAE,960578.7795232662
+RMSE,1299761.146244725
+R² Score,0.6657719736897354

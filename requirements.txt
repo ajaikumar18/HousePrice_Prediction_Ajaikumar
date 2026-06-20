@@ -1,0 +1,9 @@
+numpy>=2.2.0
+pandas>=2.3.0
+matplotlib>=3.10.0
+scikit-learn>=1.7.0
+joblib>=1.5.0
+jupyter>=1.1.0
+notebook>=7.4.0
+ipykernel>=6.30.0
+streamlit>=1.46.0
